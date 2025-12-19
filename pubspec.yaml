@@ -1,0 +1,39 @@
+name: taf
+description: A new Flutter project.
+
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  shared_preferences: ^2.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/télécharger (1).webp
+    - assets/images/montre-homme-edifice-solaire-bracelet-acier.jpg
+    - assets/images/montre-homme-quartz-solaire-citizen-supertitanium-eco-drive-cuir-brun.jpg
+    - assets/images/OIP (2).webp
+    - assets/images/TR47430_1_LargeProductImage.jpg
+    - assets/images/chaussure2.jpg
+    - assets/images/chaussure3.png
+    - assets/images/chaussure4.webp
+    - assets/images/sac1.jpg
+    - assets/images/sac2.jpg
+    - assets/images/wave.webp
+    - assets/images/orange.webp
+
+

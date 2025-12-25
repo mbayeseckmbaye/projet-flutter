@@ -1,8 +1,6 @@
 name: taf
 description: A new Flutter project.
-
 publish_to: "none"
-
 version: 1.0.0+1
 
 environment:
@@ -12,6 +10,9 @@ dependencies:
   flutter:
     sdk: flutter
 
+  # Aligné parfaitement avec "flutter" au-dessus (2 espaces)
+  http: ^1.1.0
+  image_picker: ^1.2.1
   shared_preferences: ^2.2.0
 
 dev_dependencies:
@@ -35,5 +36,3 @@ flutter:
     - assets/images/sac2.jpg
     - assets/images/wave.webp
     - assets/images/orange.webp
-
-
